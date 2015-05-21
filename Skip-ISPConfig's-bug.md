@@ -1,3 +1,5 @@
+#Forget the "always default" ISPConfig's bug
+
  1. Go to your templates folder:
 
     `cd /usr/local/ispconfig/interface/web/themes/`
