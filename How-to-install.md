@@ -1,4 +1,4 @@
-### Install (CLI)
+### Install (Linux CLI)
 
  1. Find your ISPConfig root folder, in this doc we keep the commonly used `/usr/local/ispconfig` folder.
 
