@@ -1,4 +1,4 @@
-#Forget the "always default" ISPConfig's bug
+_Forget the "always default" ISPConfig's bug_
 
  1. Go to your templates folder:
 
