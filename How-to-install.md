@@ -4,7 +4,7 @@
 * Optionnaly change logos inside images/ folder
 * Choose the theme through Tools/Interface settings
 
--
+---
 
 ### Detailed Linux CLI Install
 
