@@ -1,4 +1,4 @@
-###Short Install
+### Short Install
 
 * Copy the fullsize folder to /usr/local/ispconfig/web/themes/ (default path)
 * Optionnaly change logos inside images/ folder
@@ -6,7 +6,7 @@
 
 -
 
-###Detailed Linux CLI Install
+### Detailed Linux CLI Install
 
  1. Find your ISPConfig root folder, in this doc we keep the commonly used `/usr/local/ispconfig` folder.
 
